@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ORRERY — everyone orbits the Keeper</title>
+<style>
+  body { margin: 0; background: #141b33; color: #f6ecd7;
+         font-family: "Segoe UI", Arial, sans-serif; }
+  canvas { width: 1024px; height: 640px; max-width: 100vw;
+           display: block; margin: 0 auto; }
+  p { max-width: 1024px; margin: 0 auto; padding: 8px 16px;
+      font-size: 14px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<canvas id="cv" width="1024" height="640"></canvas>
+<p><strong>ORRERY.</strong> One law: at the end of every round,
+<strong>everyone orbits the Keeper</strong> one sector. Terrain prices
+where the turning carries you — ember burns 13/7/1 by ring, the shield
+sector smashes for 18, the Keeper's lance covers a whole sector for
+14. The forecast is exact and printed before you confirm: let it turn
+and the Ember Brute 13 burns dead but Vale 20 takes lance 14 + ember 7
+= DEAD; anchor her for 7 HP and she holds at 4; or reverse the orbit
+and the Shield Knight 18 smashes dead instead. Click a hero, click a
+sector to move, <strong>1/2/3</strong> take the priced option,
+<strong>E</strong> ends the round, <strong>Tab</strong> next hero,
+<strong>U</strong> undo, <strong>C</strong> codex, <strong>M</strong>
+campaign ledger, <strong>Esc</strong> battle. 40 battles, 18 classes,
+88 skills, 64 orbit combos, 12 bosses, 34 relics, 26 foes, 20 sector
+terrains. Static files, no network request, keyboard and mouse.</p>
+<script src="src/data.js"></script>
+<script src="src/sim.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
